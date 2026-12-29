@@ -1,0 +1,33 @@
+{
+  "active": {
+    "description": "主动贴祝",
+    "type": "bool",
+    "default": true,
+    "hint": "模型结合最近 6 条对话、引用和配图判断。每次最多读取 2 张图。"
+  },
+  "check_interval": {
+    "description": "主动判断间隔（秒）",
+    "type": "int",
+    "default": 30,
+    "hint": "设为 0 不限频率，每条符合条件的消息都可调用模型。"
+  },
+  "cooldown": {
+    "description": "主动贴祝冷却（秒）",
+    "type": "int",
+    "default": 180,
+    "hint": "每群独立计时，设为 0 不冷却。"
+  },
+  "follow": {
+    "description": "自动跟随",
+    "type": "bool",
+    "default": true,
+    "hint": "群友贴㊗️时跟贴到同一条消息，不受主动冷却影响。"
+  },
+  "provider_id": {
+    "description": "主动判断模型",
+    "type": "string",
+    "_special": "select_provider",
+    "default": "",
+    "hint": "留空使用当前会话的聊天模型。"
+  }
+}
