@@ -2,7 +2,7 @@ name: astrbot_plugin_zhu
 display_name: 贴祝
 short_desc: QQ 群主动贴㊗️，或跟随群友给同一条消息贴㊗️。
 desc: 只贴㊗️，不发聊天消息。可让模型结合群聊、引用和图片判断是否适合贴祝，也可以只跟随群友贴祝。两个模式独立开关，主动判断间隔和冷却可设为 0。
-version: 1.0.0
+version: 1.0.1
 author: Lu-666-dev
 repo: https://github.com/Lu-666-dev/astrbot_plugin_zhu
 astrbot_version: ">=4.29.1"
